@@ -85,7 +85,6 @@ const Cartao = ({
                         >
                             Salvar
                         </button>
-
                         <button
                             type="button"
                             onClick={cancelarEdicao}
